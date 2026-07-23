@@ -1,0 +1,17 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.wrapper{
+    overflow: scroll;
+    height: 90vh;
+}
+
+.wrapper div{
+    height: 30vh;
+    margin-bottom: 5vh;
+    background-color: rgb(137, 76, 177);
+    transform: translateX(-100%);
+    transition: 1s;
+}

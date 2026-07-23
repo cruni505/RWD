@@ -1,0 +1,46 @@
+body{
+    min-height: 100vh;
+}
+.content{
+    display: grid;
+    grid-template-rows: 1fr;
+}
+
+.content section {
+    width: 100%;
+    min-height: 33vh;
+}
+.content article{
+    width: 100%;   
+    height: 100%;
+}
+
+.section-1{
+    display: flex;
+    flex-direction: row;
+}
+
+.section-2{
+    display: flex;
+    flex-direction: row;
+}
+
+@media screen and (max-width: 600px){
+    .section-1{
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .section-2 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .content section {
+        min-height: auto;
+    }
+
+    .content article{   
+        height: 16.6vh;
+    }
+}

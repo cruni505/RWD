@@ -1,0 +1,48 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.theme {
+    background-color: lightgray;
+    /* width: 80%; */
+}
+
+/* Styles applied when the device/viewport width is 768px or wider */
+/* @media screen and (min-width: 768px) {
+    body {
+        background-color: lightblue;
+    }
+} */
+
+/* Styles applied when the device/viewport width is 1024px or wider */
+/* @media screen and (min-width: 1024px) {
+    body {
+        background-color: lightgreen;
+    }
+} */
+
+.header {
+    background-color: antiquewhite;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    min-width:  300;
+    max-width: 1200;
+}
+
+h1{
+    /* target/context */
+    /* By default HTML label has fontsize 16px */
+    font-size: 1.875em;
+}
+
+.container {
+    font-size: 2rem;
+}
+
+.container p {
+    font-size: .4375em;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=divice-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./index.css">
+    <title>GALLERY</title>
+</head>
+
+<body>
+    <div class="gallery-widget"> <!-- Controls to toggle between modes -->
+        <fieldset class="mode-selector">
+            <legend>Transition Mode</legend>
+            <label>
+                <input type="radio" name="mode" value="swap" checked> Image Swap (Fade)
+            </label>
+            <label>
+                <input type="radio" name="mode" value="scroll"> Image Scroll (Slide)
+            </label>
+        </fieldset>
+
+        <!-- Gallery Container -->
+        <div class="gallery-container mode-swap" id="gallery">
+
+            <!-- MODE 1: Image Swap View (Uses exactly 2 image containers for cross-fading) -->
+            <div class="swap-view">
+                <img class="swap-img active" src="https://picsum.photos/id/10/800/450" alt="Forest and lake scenery">
+                <img class="swap-img" src="" alt="">
+            </div>
+
+            <!-- MODE 2: Image Scroll View (Renders all images side-by-side) -->
+            <div class="scroll-view">
+                <div class="scroll-track">
+                    <img src="https://picsum.photos/id/10/800/450" alt="Forest and lake scenery">
+                    <img src="https://picsum.photos/id/15/800/450" alt="Rocky mountain path">
+                    <img src="https://picsum.photos/id/28/800/450" alt="Forest trees from below">
+                    <img src="https://picsum.photos/id/48/800/450" alt="Valley view at sunset">
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Controls -->
+        <nav class="gallery-nav" aria-label="Gallery Navigation">
+            <button id="prevBtn" aria-label="Previous Image">Previous</button>
+            <span id="counter" aria-live="polite">Image 1 of 4</span>
+            <button id="nextBtn" aria-label="Next Image">Next</button>
+        </nav>
+    </div>
+</body>
+<script src="./index.js"></script>
+
+</html>

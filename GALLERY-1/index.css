@@ -1,0 +1,91 @@
+.gallery-widget {
+  max-width: 800px;
+  margin: 2rem auto;
+  font-family: system-ui, sans-serif;
+}
+
+.mode-selector {
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+}
+
+/* Base Gallery Frame */
+.gallery-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.gallery-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ==========================================
+   MODE 1: Image Swap Styles (Fade Out -> In)
+   ========================================== */
+.swap-view {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.swap-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.swap-img.active {
+  opacity: 1;
+}
+
+/* Hide inactive mode viewports */
+.gallery-container.mode-swap .scroll-view { display: none; }
+.gallery-container.mode-scroll .swap-view { display: none; }
+
+/* ==========================================
+   MODE 2: Image Scroll Styles (Sliding Track)
+   ========================================== */
+.scroll-view {
+  width: 100%;
+  height: 100%;
+  overflow: hidden; /* Scroll position driven programmatically */
+}
+
+.scroll-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.scroll-track img {
+  flex: 0 0 100%;
+  width: 100%;
+}
+
+/* Navigation UI */
+.gallery-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.gallery-nav button {
+  padding: 0.5rem 1.2rem;
+  cursor: pointer;
+  border: 1px solid #333;
+  background: #fff;
+  border-radius: 4px;
+}

@@ -1,0 +1,18 @@
+.container {
+    background-color: khaki;
+    padding: 5px;
+    border: 1px solid black;
+    display: flex;
+    /* flex-direction: row; */
+    /* flex-wrap: wrap; */
+    flex-flow: row wrap;
+}
+
+.box{
+    border: 3px solid black;
+    font-size: 30px;
+    text-align: center;
+    margin: 15px;
+
+    width: 100px;
+}
